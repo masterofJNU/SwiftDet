@@ -1,0 +1,14 @@
+Model,Latency(ms),mAP@0.5-0.95
+SlimDet-s,17.5,33.6
+SlimDet-m,26.4,38.9
+SlimDet,32.8,40.2
+YOLOv3t,26.5,33.2
+YOLOv5n,28.5,34.3
+YOLOv6n,26.1,37.5
+YOLOv8n,27.3,37.3
+YOLOv9n,54.5,38.3
+YOLOv10n,31.8,38.5
+YOLOv11n,29.9,39.5
+YOLOX-tiny,36.9,32.8
+
+
